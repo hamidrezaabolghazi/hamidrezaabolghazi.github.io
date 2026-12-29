@@ -1,6 +1,6 @@
 # Hamid Reza Abolghazi — Portfolio
 
-A Persian-first, bilingual (Persian / English) portfolio built with React, TypeScript and Vite. It is a static website intended for free publication with GitHub Pages.
+A Persian-first, bilingual (Persian / English) portfolio built with React, TypeScript and Vite. It is a static website published for free with GitHub Pages at https://hamidrezaabolghazi.github.io/ .
 
 ## Run locally
 
@@ -24,11 +24,11 @@ The production output is generated in `dist/`. The production build was verified
 
 The repository includes `.github/workflows/deploy.yml`. It builds the project and publishes `dist/` after each push to `main`.
 
-1. Create a **public** GitHub repository (suggested name: `hamid-reza-portfolio`).
+1. Create a **public** GitHub repository named `hamidrezaabolghazi.github.io` (the user-site naming pattern: `YOUR-USERNAME.github.io`).
 2. Push the contents of this folder to the repository root, including the hidden `.github` folder.
 3. Open **Settings → Pages** and set **Source** to **GitHub Actions**.
 4. Push to `main`, then check the **Actions** tab for `Deploy portfolio to GitHub Pages`.
-5. The site URL will be `https://YOUR-USERNAME.github.io/hamid-reza-portfolio/`.
+5. The live site URL is `https://hamidrezaabolghazi.github.io/`.
 
 The Vite `base: './'` configuration keeps asset paths relative, so it works as either a repository site or a user site.
 
